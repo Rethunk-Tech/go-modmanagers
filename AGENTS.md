@@ -4,8 +4,7 @@ This module reads the files other mod managers keep their profiles in, one packa
 
 ## Gate
 
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH. The `windows-latest` test job is the only place
+`gate` is the command. The `windows-latest` test job is the only place
 Windows-only behaviour runs: `vortex`'s `TestReadReportsLocked` and the readers' backslash and drive-letter paths.
 
 ## Shape
