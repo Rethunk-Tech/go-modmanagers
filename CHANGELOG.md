@@ -6,6 +6,10 @@ Notable changes to `go-modmanagers`. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `galefile`: Gale's `AppID`, `Database`, `HasDatabase` and `CodeID` without the SQLite driver; the `gale` names forward to it.
+
 ## [0.3.1] - 2026-11-21
 
 ### Fixed

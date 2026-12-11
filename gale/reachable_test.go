@@ -18,7 +18,7 @@ func TestProfilesReachablePathAnchorsOnSlugThenProfiles(t *testing.T) {
 		t.Fatal(err)
 	}
 
-	db := filepath.Join(dataDir, databaseFile)
+	db := filepath.Join(dataDir, "data.sqlite3")
 	conn, err := sql.Open("sqlite", db)
 	if err != nil {
 		t.Fatal(err)

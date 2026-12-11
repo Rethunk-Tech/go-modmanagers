@@ -2,46 +2,15 @@ package gale
 
 import (
 	"context"
-	"encoding/base64"
 	"errors"
 	"net/http"
-	"regexp"
-	"strings"
 
 	httpkit "github.com/Rethunk-Tech/go-httpkit"
+	"github.com/Rethunk-Tech/go-modmanagers/galefile"
 )
 
-// codeID is the id Gale's server makes: six upper-case letters or digits.
-var codeID = regexp.MustCompile(`^[A-Z0-9]{6}$`)
-
-// legacyID is the id older Gale profiles have: a UUID in unpadded URL-safe base64, case-sensitive.
-func legacyID(text string) bool {
-	b, err := base64.RawURLEncoding.DecodeString(text)
-	return err == nil && len(text) == 22 && len(b) == 16
-}
-
-// links are the prefixes Gale puts before a sync id: its "Copy link" address and its own deep link.
-var links = []string{"https://gale.kesomannen.com/api/desktop/profile/sync/clone/", "gale://profile/sync/clone/"}
-
-// CodeID is pasted text as the id Gale's server knows: a six-character code, upper-cased (people retype codes,
-// and the server stores them upper-case), or an older profile's 22-character base64url UUID, unchanged. Gale's
-// copied sync link and its gale:// deep link are read for the id at their end. ok is false for any other text.
-func CodeID(text string) (id string, ok bool) {
-	text = strings.TrimSpace(text)
-	for _, prefix := range links {
-		if rest, found := strings.CutPrefix(text, prefix); found {
-			text = strings.TrimSuffix(rest, "/")
-			break
-		}
-	}
-	if legacyID(text) {
-		return text, true
-	}
-	if up := strings.ToUpper(text); codeID.MatchString(up) {
-		return up, true
-	}
-	return "", false
-}
+// CodeID is galefile.CodeID.
+func CodeID(text string) (id string, ok bool) { return galefile.CodeID(text) }
 
 // Client reads sync codes from Gale's server.
 type Client struct {

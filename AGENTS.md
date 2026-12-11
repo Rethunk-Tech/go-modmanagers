@@ -36,6 +36,7 @@ Windows-only behaviour runs: `vortex`'s `TestReadReportsLocked` and the readers'
 | `r2modman/export.go` | `.r2z` reading and its admission, `WriteExport`, `ParseVersion` |
 | `r2modman/code.go` | Profile codes and the Thunderstore client |
 | `r2modman/profile.go` | Profile folders, `BepInEx/config`, data folders |
+| `galefile/galefile.go` | Gale's database path and sync-code ids, with no SQLite import |
 | `gale/gale.go` | The profiles table, data folders, mods JSON |
 | `gale/code.go` | Sync-code ids and the sync client |
 | `internal/managerbase` | The per-OS base folder shared by `r2modman` and `gale` |

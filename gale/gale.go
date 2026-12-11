@@ -14,17 +14,14 @@ import (
 	"strings"
 
 	"github.com/Rethunk-Tech/go-desktopenv/userdirs"
+	"github.com/Rethunk-Tech/go-modmanagers/galefile"
 	"github.com/Rethunk-Tech/go-modmanagers/internal/managerbase"
 	safefs "github.com/Rethunk-Tech/go-safefs"
 	_ "modernc.org/sqlite" // registers the "sqlite" driver Profiles opens
 )
 
-// AppID is the folder Gale keeps its data in below the user's data directory (Kesomannen/gale
-// src-tauri/src/util/path.rs, APP_GUID and default_app_data_dir).
-const AppID = "com.kesomannen.gale"
-
-// databaseFile is Gale's database file (src-tauri/src/db/mod.rs:24).
-const databaseFile = "data.sqlite3"
+// AppID is galefile.AppID.
+const AppID = galefile.AppID
 
 // Bases is the folder Gale's data directory sits in, per OS, as the dirs crate resolves it: on Linux the host's
 // XDG data home (the host's even inside a Flatpak, never the sandbox's own), on Windows %AppData%, elsewhere the
@@ -43,11 +40,11 @@ func DataDirs(bases ...string) []string {
 	return out
 }
 
-// HasDatabase reports <dir>/data.sqlite3 as a regular file.
-func HasDatabase(dir string) bool { return safefs.IsFile(Database(dir)) }
+// HasDatabase is galefile.HasDatabase.
+func HasDatabase(dir string) bool { return galefile.HasDatabase(dir) }
 
-// Database is <dir>/data.sqlite3.
-func Database(dir string) string { return filepath.Join(dir, databaseFile) }
+// Database is galefile.Database.
+func Database(dir string) string { return galefile.Database(dir) }
 
 // Profile is one row of Gale's profiles table (migrations/01-initial/up.sql).
 type Profile struct {
