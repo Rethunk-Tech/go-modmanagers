@@ -6,6 +6,8 @@ Notable changes to `go-modmanagers`. The format follows
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-10
+
 ### Added
 
 - `galefile`: Gale's `AppID`, `Database`, `HasDatabase` and `CodeID` without the SQLite driver; the `gale` names forward to it.
@@ -53,7 +55,8 @@ Notable changes to `go-modmanagers`. The format follows
 - `stardrop`: list and read Stardrop profiles (both enabled-mod shapes, preserved configs, Nexus ids) and resolve its mods folder from `Settings.json`.
 - `mo2`: open any Mod Organizer 2 instance folder with its configurable mods and profiles folders resolved, list profiles, read `modlist.txt` and `meta.ini`.
 
-[Unreleased]: https://github.com/Rethunk-Tech/go-modmanagers/compare/v0.3.1...HEAD
+[Unreleased]: https://github.com/Rethunk-Tech/go-modmanagers/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/Rethunk-Tech/go-modmanagers/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/Rethunk-Tech/go-modmanagers/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/Rethunk-Tech/go-modmanagers/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/Rethunk-Tech/go-modmanagers/compare/v0.2.0...v0.2.1
