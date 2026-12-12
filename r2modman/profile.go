@@ -11,7 +11,7 @@ import (
 	"github.com/Rethunk-Tech/go-desktopenv/userdirs"
 	"github.com/Rethunk-Tech/go-modmanagers/internal/managerbase"
 	safefs "github.com/Rethunk-Tech/go-safefs"
-	"go.yaml.in/yaml/v3"
+	"go.yaml.in/yaml/v4"
 )
 
 // IsProfileFolder reports a folder holding a mods.yml file.

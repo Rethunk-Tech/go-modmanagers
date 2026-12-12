@@ -15,7 +15,7 @@ import (
 
 	archive "github.com/Rethunk-Tech/go-archive"
 	safefs "github.com/Rethunk-Tech/go-safefs"
-	"go.yaml.in/yaml/v3"
+	"go.yaml.in/yaml/v4"
 )
 
 const (
