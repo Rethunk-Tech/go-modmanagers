@@ -6,6 +6,10 @@ Notable changes to `go-modmanagers`. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Dependencies updated: go-archive v0.3.3, go-desktopenv v0.9.4, go-httpkit v0.3.3, go-safefs v0.10.1.
+
 ## [0.4.0] - 2026-12-10
 
 ### Added
