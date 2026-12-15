@@ -11,10 +11,10 @@ tool (
 )
 
 require (
-	github.com/Rethunk-Tech/go-archive v0.3.2
-	github.com/Rethunk-Tech/go-desktopenv v0.9.3
-	github.com/Rethunk-Tech/go-httpkit v0.3.2
-	github.com/Rethunk-Tech/go-safefs v0.10.0
+	github.com/Rethunk-Tech/go-archive v0.3.3
+	github.com/Rethunk-Tech/go-desktopenv v0.9.4
+	github.com/Rethunk-Tech/go-httpkit v0.3.3
+	github.com/Rethunk-Tech/go-safefs v0.10.1
 	github.com/syndtr/goleveldb v1.0.1-0.20220721030215-126854af5e6d
 	go.yaml.in/yaml/v4 v4.0.0
 	golang.org/x/sys v0.51.0
