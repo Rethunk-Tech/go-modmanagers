@@ -40,8 +40,8 @@ github.com/MirrexOne/unqueryvet v1.5.4 h1:38QOxShO7JmMWT+eCdDMbcUgGCOeJphVkzzRgy
 github.com/MirrexOne/unqueryvet v1.5.4/go.mod h1:fs9Zq6eh1LRIhsDIsxf9PONVUjYdFHdtkHIgZdJnyPU=
 github.com/OpenPeeDeeP/depguard/v2 v2.3.0 h1:AzcyrJSVScO5DztG8NB5XSKNeuxqgFsLQf+sTXEbF8w=
 github.com/OpenPeeDeeP/depguard/v2 v2.3.0/go.mod h1:s0C87mbhDHS0xxt0K9kkxb+w+W1mdvgUyajfFs4AcfI=
-github.com/Rethunk-Tech/go-archive v0.3.3 h1:34dtoT9ltieOkbtwV38RJz1Xyg9Vvo3l8xFq9PE2YA0=
-github.com/Rethunk-Tech/go-archive v0.3.3/go.mod h1:gdBpK/rRddsj2YIlGS35bO1PunrJydPBh+TbDVHEZB8=
+github.com/Rethunk-Tech/go-archive v0.3.4 h1:loDh0EPt2IiiFEGDNGLn86krbLrN+XgiYAt6hgCunmY=
+github.com/Rethunk-Tech/go-archive v0.3.4/go.mod h1:CmWjVduy+O9zKmAtxEkbD1j0fIFrW2cJTYuKwuqUHXQ=
 github.com/Rethunk-Tech/go-desktopenv v0.9.4 h1:N5cT08H5wu1sqa34w8TgEhuVCIu9zUjWu3HDwPLZ4/w=
 github.com/Rethunk-Tech/go-desktopenv v0.9.4/go.mod h1:qPESOP8hwzEvsuHipg5G3if+oHGP9gTjbKY8abqUK+I=
 github.com/Rethunk-Tech/go-httpkit v0.3.3 h1:JaC3XPDv/LzC+Yqup4IW8SWpqL7c5JIzgUCgWtMaIm4=
